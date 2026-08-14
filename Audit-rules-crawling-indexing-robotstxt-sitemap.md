@@ -56,39 +56,39 @@ Checks robots.txt syntax and reachability, and sitemap.xml/sitemap-index validit
 
 | ID | Rule | Severity | Weight |
 |---|---|---|---|
-| `robots-disallow-all` | [[robots.txt blocks all crawlers](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-disallow-all)](#rule-robots-disallow-all) | Critical | 15 pts |
-| `sitemap-empty` | [[Sitemap contains no URLs](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-empty)](#rule-sitemap-empty) | High | 10 pts |
-| `sitemap-fetch` | [[Could not fetch XML sitemap](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-fetch)](#rule-sitemap-fetch) | High | 10 pts |
+| `robots-disallow-all` | [[robots.txt blocks all crawlers](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-disallow-all)](#rule-robots-disallow-all) | Critical | 15 pts |
+| `sitemap-empty` | [[Sitemap contains no URLs](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-empty)](#rule-sitemap-empty) | High | 10 pts |
+| `sitemap-fetch` | [[Could not fetch XML sitemap](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-fetch)](#rule-sitemap-fetch) | High | 10 pts |
 | `sitemap-http` | [Sitemap returned HTTP *(actual HTTP status code)*](#rule-sitemap-http) | High | 10 pts |
-| `sitemap-not-xml` | [[Sitemap response is not XML](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-not-xml)](#rule-sitemap-not-xml) | High | 10 pts |
-| `sitemap-parse` | [[Sitemap XML could not be parsed](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-parse)](#rule-sitemap-parse) | High | 10 pts |
-| `sitemap-root` | [[Invalid sitemap root element](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-root)](#rule-sitemap-root) | High | 10 pts |
-| `sitemap-index-empty` | [[Sitemap index contains no child sitemaps](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-index-empty)](#rule-sitemap-index-empty) | High | 9 pts |
+| `sitemap-not-xml` | [[Sitemap response is not XML](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-not-xml)](#rule-sitemap-not-xml) | High | 10 pts |
+| `sitemap-parse` | [[Sitemap XML could not be parsed](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-parse)](#rule-sitemap-parse) | High | 10 pts |
+| `sitemap-root` | [[Invalid sitemap root element](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-root)](#rule-sitemap-root) | High | 10 pts |
+| `sitemap-index-empty` | [[Sitemap index contains no child sitemaps](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-index-empty)](#rule-sitemap-index-empty) | High | 9 pts |
 | `sitemap-missing-loc` | [N sitemap entry is/ies are missing `<loc>`](#rule-sitemap-missing-loc) | High | 9 pts |
 | `robots-error` | [robots.txt returned HTTP *(actual HTTP status code)*](#rule-robots-error) | Medium | 8 pts |
 | `sitemap-index-missing-loc` | [N sitemap index entry is/ies are missing `<loc>`](#rule-sitemap-index-missing-loc) | Medium | 8 pts |
-| `sitemap-index-size` | [[Sitemap index lists N child sitemaps (limit is 50,000)](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-index-size)](#rule-sitemap-index-size) | Medium | 8 pts |
-| `sitemap-invalid-loc` | [[N sitemap URL(s) is/are not valid absolute URLs](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-invalid-loc)](#rule-sitemap-invalid-loc) | Medium | 8 pts |
-| `sitemap-missing` | [[No XML sitemap found](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-missing)](#rule-sitemap-missing) | Medium | 8 pts |
-| `sitemap-size` | [[Sitemap lists N URLs (limit is 50,000)](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-size)](#rule-sitemap-size) | Medium | 8 pts |
-| `robots-fetch` | [[Could not fetch robots.txt](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-fetch)](#rule-robots-fetch) | Medium | 7 pts |
-| `robots-no-groups` | [[robots.txt has no User-agent blocks](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-no-groups)](#rule-robots-no-groups) | Medium | 7 pts |
-| `sitemap-file-size` | [[Sitemap file is N MB (limit is 50 MB uncompressed)](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-file-size)](#rule-sitemap-file-size) | Medium | 7 pts |
-| `sitemap-index-invalid-loc` | [[N child sitemap URL(s) is/are invalid](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-index-invalid-loc)](#rule-sitemap-index-invalid-loc) | Medium | 7 pts |
-| `sitemap-index-unreachable` | [[N referenced child sitemap(s) could not be reached](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-index-unreachable)](#rule-sitemap-index-unreachable) | Medium | 7 pts |
-| `sitemap-off-domain` | [[Sitemap URLs are all on a different domain](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-off-domain)](#rule-sitemap-off-domain) | Medium | 7 pts |
-| `robots-missing` | [[No robots.txt found](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-missing)](#rule-robots-missing) | Medium | 6 pts |
-| `robots-no-sitemap` | [[robots.txt does not declare a sitemap](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-no-sitemap)](#rule-robots-no-sitemap) | Medium | 6 pts |
-| `robots-empty` | [[robots.txt is empty](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-empty)](#rule-robots-empty) | Medium | 5 pts |
-| `sitemap-duplicates` | [[N duplicate URL(s) in sitemap](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-duplicates)](#rule-sitemap-duplicates) | Medium | 5 pts |
-| `robots-malformed` | [[robots.txt contains unrecognized directives](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-malformed)](#rule-robots-malformed) | Low | 4 pts |
-| `sitemap-lastmod` | [[N sitemap entry has/ies have invalid lastmod dates](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-lastmod)](#rule-sitemap-lastmod) | Low | 4 pts |
-| `sitemap-mixed-domain` | [[N sitemap URL(s) on a different domain](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-mixed-domain)](#rule-sitemap-mixed-domain) | Low | 4 pts |
-| `robots-content-type` | [[robots.txt has an unusual Content-Type](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-content-type)](#rule-robots-content-type) | Low | 3 pts |
-| `robots-present` | [[robots.txt is present and readable](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-present)](#rule-robots-present) | Positive signal | 0 pts |
-| `robots-sitemap-declared` | [[robots.txt declares N sitemap(s)](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-robots-sitemap-declared)](#rule-robots-sitemap-declared) | Positive signal | 0 pts |
-| `sitemap-index-valid` | [[Sitemap index is valid (N child sitemap(s))](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-index-valid)](#rule-sitemap-index-valid) | Positive signal | 0 pts |
-| `sitemap-valid` | [[Sitemap is valid (N URL(s))](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-sitemap-valid)](#rule-sitemap-valid) | Positive signal | 0 pts |
+| `sitemap-index-size` | [[Sitemap index lists N child sitemaps (limit is 50,000)](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-index-size)](#rule-sitemap-index-size) | Medium | 8 pts |
+| `sitemap-invalid-loc` | [[N sitemap URL(s) is/are not valid absolute URLs](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-invalid-loc)](#rule-sitemap-invalid-loc) | Medium | 8 pts |
+| `sitemap-missing` | [[No XML sitemap found](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-missing)](#rule-sitemap-missing) | Medium | 8 pts |
+| `sitemap-size` | [[Sitemap lists N URLs (limit is 50,000)](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-size)](#rule-sitemap-size) | Medium | 8 pts |
+| `robots-fetch` | [[Could not fetch robots.txt](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-fetch)](#rule-robots-fetch) | Medium | 7 pts |
+| `robots-no-groups` | [[robots.txt has no User-agent blocks](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-no-groups)](#rule-robots-no-groups) | Medium | 7 pts |
+| `sitemap-file-size` | [[Sitemap file is N MB (limit is 50 MB uncompressed)](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-file-size)](#rule-sitemap-file-size) | Medium | 7 pts |
+| `sitemap-index-invalid-loc` | [[N child sitemap URL(s) is/are invalid](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-index-invalid-loc)](#rule-sitemap-index-invalid-loc) | Medium | 7 pts |
+| `sitemap-index-unreachable` | [[N referenced child sitemap(s) could not be reached](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-index-unreachable)](#rule-sitemap-index-unreachable) | Medium | 7 pts |
+| `sitemap-off-domain` | [[Sitemap URLs are all on a different domain](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-off-domain)](#rule-sitemap-off-domain) | Medium | 7 pts |
+| `robots-missing` | [[No robots.txt found](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-missing)](#rule-robots-missing) | Medium | 6 pts |
+| `robots-no-sitemap` | [[robots.txt does not declare a sitemap](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-no-sitemap)](#rule-robots-no-sitemap) | Medium | 6 pts |
+| `robots-empty` | [[robots.txt is empty](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-empty)](#rule-robots-empty) | Medium | 5 pts |
+| `sitemap-duplicates` | [[N duplicate URL(s) in sitemap](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-duplicates)](#rule-sitemap-duplicates) | Medium | 5 pts |
+| `robots-malformed` | [[robots.txt contains unrecognized directives](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-malformed)](#rule-robots-malformed) | Low | 4 pts |
+| `sitemap-lastmod` | [[N sitemap entry has/ies have invalid lastmod dates](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-lastmod)](#rule-sitemap-lastmod) | Low | 4 pts |
+| `sitemap-mixed-domain` | [[N sitemap URL(s) on a different domain](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-mixed-domain)](#rule-sitemap-mixed-domain) | Low | 4 pts |
+| `robots-content-type` | [[robots.txt has an unusual Content-Type](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-content-type)](#rule-robots-content-type) | Low | 3 pts |
+| `robots-present` | [[robots.txt is present and readable](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-present)](#rule-robots-present) | Positive signal | 0 pts |
+| `robots-sitemap-declared` | [[robots.txt declares N sitemap(s)](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-robots-sitemap-declared)](#rule-robots-sitemap-declared) | Positive signal | 0 pts |
+| `sitemap-index-valid` | [[Sitemap index is valid (N child sitemap(s))](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-index-valid)](#rule-sitemap-index-valid) | Positive signal | 0 pts |
+| `sitemap-valid` | [[Sitemap is valid (N URL(s))](https://github.com/armin5872/OptiQra/wiki/Audit-rules-crawling-indexing-robotstxt-sitemap#rule-sitemap-valid)](#rule-sitemap-valid) | Positive signal | 0 pts |
 
 ---
 
