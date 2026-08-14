@@ -1,7 +1,6 @@
 # OptiQra Audit Rules Reference
 
-**Welcome, Thank You For Your Interstest In OptiQra's Wiki.**
-This wiki documents every audit rule implemented in OptiQra's scoring engine, generated directly from the source in `src/lib/*Audit.ts` and related modules (`2026-08-14`, against the `master` branch). There are **205 distinct rule checks** across 13 categories, each pulled directly from the `issue()`/`pass()` calls in the audit modules — nothing here is hand-summarized from the README, it's read out of the code that actually runs.
+**Welcome, Thank You For Your Interstest In OptiQra's Wiki**.This wiki documents every audit rule implemented in OptiQra's scoring engine, generated directly from the source in `src/lib/*Audit.ts` and related modules (`2026-08-14`, against the `master` branch). There are **205 distinct rule checks** across 13 categories, each pulled directly from the `issue()`/`pass()` calls in the audit modules — nothing here is hand-summarized from the README, it's read out of the code that actually runs.
 
 ## Scope note: live URL scans vs. project/codebase scans
 
@@ -22,16 +21,16 @@ Each category starts at 100 points. Every failed rule subtracts its `weight` fro
 
 ## Categories
 
-- [[SEO]() — 30 rules
-- [[Performance]() — 8 rules
-- [[Accessibility]() — 6 rules
-- [[Conversion & Trust]()](Audit-Rules-Conversion-Trust) — 6 rules
-- [[GEO (Generative Engine Optimization)]() — 10 rules
-- [[AEO (Answer Engine Optimization)]() — 24 rules
-- [[Security Headers]() — 23 rules
-- [[Structured Data]() — 42 rules
-- [[Crawling & Indexing() — 33 rules
-- [[Duplicate Content]() — 5 rules
-- [[Links]()](Audit-Rules-Links) — 12 rules
-- [[Core Web Vitals (PageSpeed)]() — 4 rules
-- [[JS Rendering / Client-Side Content]() — 2 rules
+- [[SEO](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-SEO)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-SEO) — 30 rules
+- [[Performance](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Performance)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Performance) — 8 rules
+- [[Accessibility](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Accessibility)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Accessibility) — 6 rules
+- [[Conversion & Trust](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Conversion-Trust)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Conversion-Trust) — 6 rules
+- [[GEO (Generative Engine Optimization)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-GEO-Generative-Engine-Optimization)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-GEO-Generative-Engine-Optimization) — 10 rules
+- [[AEO (Answer Engine Optimization)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-AEO-Answer-Engine-Optimization)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-AEO-Answer-Engine-Optimization) — 24 rules
+- [[Security Headers](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Security-Headers)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Security-Headers) — 23 rules
+- [[Structured Data](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Structured-Data)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Structured-Data) — 42 rules
+- [[Crawling & Indexing (robots.txt / sitemap)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Crawling-Indexing-robotstxt-sitemap)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Crawling-Indexing-robotstxt-sitemap) — 33 rules
+- [[Duplicate Content](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Duplicate-Content)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Duplicate-Content) — 5 rules
+- [[Links](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Links)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Links) — 12 rules
+- [[Core Web Vitals (PageSpeed)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Core-Web-Vitals-PageSpeed)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-Core-Web-Vitals-PageSpeed) — 4 rules
+- [[JS Rendering / Client-Side Content](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-JS-Rendering-Client-Side-Content)](https://github.com/armin5872/OptiQra/wiki/Audit-Rules-JS-Rendering-Client-Side-Content) — 2 rules
