@@ -50,36 +50,36 @@ Checks OptiQra runs against the crawled HTML of every page — titles, meta tags
 
 | ID | Rule | Severity | Weight |
 |---|---|---|---|
-| `noindex` | [[Page is marked noindex](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-noindex)](#rule-noindex) | Critical | 15 pts |
-| `title` | [[Title tag is missing](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-title)](#rule-title) | Critical | 14 pts |
-| `alt-text` | [[N of N images missing alt text](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-alt-text)](#rule-alt-text) | Medium–High | 6–10 pts (scales with how much of the page is affected — see source) |
-| `h1-missing` | [[No H1 heading found](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-h1-missing)](#rule-h1-missing) | High | 10 pts |
-| `meta-desc` | [[No meta description](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-meta-desc)](#rule-meta-desc) | High | 9 pts |
-| `canonical` | [[Missing canonical tag](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-canonical)](#rule-canonical) | Medium | 8 pts |
-| `og-image` | [[Missing og:image](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-og-image)](#rule-og-image) | Medium | 8 pts |
-| `h1-multiple` | [[Multiple H1 headings found (N)](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-h1-multiple)](#rule-h1-multiple) | Medium | 6 pts |
-| `heading-order` | [[Heading levels skip a step](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-heading-order)](#rule-heading-order) | Medium | 6 pts |
-| `thin-content` | [[Page has very little text content (N words)](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-thin-content)](#rule-thin-content) | Medium | 6 pts |
-| `title-length` | [[Title tag length is off](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-title-length)](#rule-title-length) | Medium | 6 pts |
-| `hreflang-invalid` | [[Invalid hreflang language code(s) found](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-hreflang-invalid)](#rule-hreflang-invalid) | Medium | 5 pts |
-| `meta-desc-length` | [[Meta description length is off](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-meta-desc-length)](#rule-meta-desc-length) | Medium | 5 pts |
-| `og-basic` | [[Missing core Open Graph tags](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-og-basic)](#rule-og-basic) | Medium | 5 pts |
-| `canonical-cross-domain` | [[Canonical tag points to a different domain](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-canonical-cross-domain)](#rule-canonical-cross-domain) | Low | 4 pts |
-| `hreflang-no-self-reference` | [[Page doesn't reference itself in its hreflang set](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-hreflang-no-self-reference)](#rule-hreflang-no-self-reference) | Low | 4 pts |
-| `twitter-card` | [[Missing twitter:card](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-twitter-card)](#rule-twitter-card) | Low | 4 pts |
+| `noindex` | [[Page is marked noindex](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-noindex)](#rule-noindex) | Critical | 15 pts |
+| `title` | [[Title tag is missing](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-title)](#rule-title) | Critical | 14 pts |
+| `alt-text` | [[N of N images missing alt text](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-alt-text)](#rule-alt-text) | Medium–High | 6–10 pts (scales with how much of the page is affected — see source) |
+| `h1-missing` | [[No H1 heading found](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-h1-missing)](#rule-h1-missing) | High | 10 pts |
+| `meta-desc` | [[No meta description](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-meta-desc)](#rule-meta-desc) | High | 9 pts |
+| `canonical` | [[Missing canonical tag](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-canonical)](#rule-canonical) | Medium | 8 pts |
+| `og-image` | [[Missing og:image](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-og-image)](#rule-og-image) | Medium | 8 pts |
+| `h1-multiple` | [[Multiple H1 headings found (N)](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-h1-multiple)](#rule-h1-multiple) | Medium | 6 pts |
+| `heading-order` | [[Heading levels skip a step](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-heading-order)](#rule-heading-order) | Medium | 6 pts |
+| `thin-content` | [[Page has very little text content (N words)](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-thin-content)](#rule-thin-content) | Medium | 6 pts |
+| `title-length` | [[Title tag length is off](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-title-length)](#rule-title-length) | Medium | 6 pts |
+| `hreflang-invalid` | [[Invalid hreflang language code(s) found](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-hreflang-invalid)](#rule-hreflang-invalid) | Medium | 5 pts |
+| `meta-desc-length` | [[Meta description length is off](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-meta-desc-length)](#rule-meta-desc-length) | Medium | 5 pts |
+| `og-basic` | [[Missing core Open Graph tags](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-og-basic)](#rule-og-basic) | Medium | 5 pts |
+| `canonical-cross-domain` | [[Canonical tag points to a different domain](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-canonical-cross-domain)](#rule-canonical-cross-domain) | Low | 4 pts |
+| `hreflang-no-self-reference` | [[Page doesn't reference itself in its hreflang set](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-hreflang-no-self-reference)](#rule-hreflang-no-self-reference) | Low | 4 pts |
+| `twitter-card` | [[Missing twitter:card](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-twitter-card)](#rule-twitter-card) | Low | 4 pts |
 | `twitter-card-invalid` | [Unrecognized twitter:card value ("*(actual value found on the page)*")](#rule-twitter-card-invalid) | Low | 4 pts |
-| `canonical-relative` | [[Canonical tag uses a relative URL](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-canonical-relative)](#rule-canonical-relative) | Low | 3 pts |
-| `favicon` | [[No favicon declared](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-favicon)](#rule-favicon) | Low | 3 pts |
-| `hreflang-no-x-default` | [[No x-default hreflang fallback](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-hreflang-no-x-default)](#rule-hreflang-no-x-default) | Low | 3 pts |
-| `meta-charset` | [[No charset declared](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-meta-charset)](#rule-meta-charset) | Low | 3 pts |
-| `meta-desc-duplicates-title` | [[Meta description is identical to the title tag](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-meta-desc-duplicates-title)](#rule-meta-desc-duplicates-title) | Low | 3 pts |
-| `og-url` | [[Missing og:url](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-og-url)](#rule-og-url) | Low | 3 pts |
-| `twitter-content` | [[Twitter card is missing N](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-twitter-content)](#rule-twitter-content) | Low | 3 pts |
-| `og-site-name` | [[Missing og:site_name](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-og-site-name)](#rule-og-site-name) | Low | 2 pts |
-| `og-type` | [[Missing og:type](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-og-type)](#rule-og-type) | Low | 2 pts |
-| `url-structure` | [[URL structure could be cleaner](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-url-structure)](#rule-url-structure) | Low | 2 pts |
-| `h1` | [[Exactly one H1 heading](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-h1)](#rule-h1) | Positive signal | 0 pts |
-| `hreflang-valid` | [[hreflang codes are valid](https://claude.ai/chat/41b2227c-de59-409d-9712-931cb3de8fba#rule-hreflang-valid)](#rule-hreflang-valid) | Positive signal | 0 pts |
+| `canonical-relative` | [[Canonical tag uses a relative URL](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-canonical-relative)](#rule-canonical-relative) | Low | 3 pts |
+| `favicon` | [[No favicon declared](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-favicon)](#rule-favicon) | Low | 3 pts |
+| `hreflang-no-x-default` | [[No x-default hreflang fallback](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-hreflang-no-x-default)](#rule-hreflang-no-x-default) | Low | 3 pts |
+| `meta-charset` | [[No charset declared](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-meta-charset)](#rule-meta-charset) | Low | 3 pts |
+| `meta-desc-duplicates-title` | [[Meta description is identical to the title tag](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-meta-desc-duplicates-title)](#rule-meta-desc-duplicates-title) | Low | 3 pts |
+| `og-url` | [[Missing og:url](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-og-url)](#rule-og-url) | Low | 3 pts |
+| `twitter-content` | [[Twitter card is missing N](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-twitter-content)](#rule-twitter-content) | Low | 3 pts |
+| `og-site-name` | [[Missing og:site_name](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-og-site-name)](#rule-og-site-name) | Low | 2 pts |
+| `og-type` | [[Missing og:type](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-og-type)](#rule-og-type) | Low | 2 pts |
+| `url-structure` | [[URL structure could be cleaner](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-url-structure)](#rule-url-structure) | Low | 2 pts |
+| `h1` | [[Exactly one H1 heading](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-h1)](#rule-h1) | Positive signal | 0 pts |
+| `hreflang-valid` | [[hreflang codes are valid](https://github.com/armin5872/OptiQra/wiki/Audit-rules-seo#rule-hreflang-valid)](#rule-hreflang-valid) | Positive signal | 0 pts |
 
 ---
 
